@@ -1,3 +1,11 @@
+<a name="top"></a>
+# EXTENDED MARK DOWN CHEAT SHEET
+
+Here's an extended markdown cheat sheet for referring extra Markdown syntax which you may find handy.
+For each command, I have given an example of how the command will be shown along with the syntax which will be mentioned next to it in ` Code block `
+
+***
+
 > ESCAPE FORMATTING CHARACTERS: 
 
 Put  backslash ` \ ` before the character you want to escape 
@@ -62,3 +70,5 @@ _   underscore
 ```
 
 ***
+
+<a href="#top">  Click here to go to the top of the page </a> 
