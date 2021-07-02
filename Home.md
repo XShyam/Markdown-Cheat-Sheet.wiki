@@ -7,11 +7,11 @@ For each command, I have given an example of how the command will be shown along
 ***
 > HEADING:
 
-# HEADING 1  |   ` H1  - #  `
+# HEADING 1  |   ` #  HEADING 1 `
 
-## HEADING 2  |   ` H2 - ##  `
+## HEADING 2  |   ` ## HEADING 2 `
 
-### HEADING 3  |   ` H3 - ### `
+### HEADING 3  |   ` ### HEADING 3 `
 
 ***
 > BOLD:
