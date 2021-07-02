@@ -48,15 +48,6 @@ _   underscore
 
 ***
 
-> STRIKETHROUGH:
-
-∼∼ The quick brown fox jumps over the lazy dog. ∼∼
-
-```
-∼∼ The quick brown fox jumps over the lazy dog. ∼∼
-```
-
-***
 > TASK LIST:
 
 - [x] Write a cheat sheet on markdown
