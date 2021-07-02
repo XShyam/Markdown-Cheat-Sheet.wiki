@@ -1,6 +1,9 @@
 <a name="top"></a>
 # MARK DOWN CHEAT SHEET
 
+Here's a cheat sheet for referring Markdown syntax.
+For each command, I have given an example of how the command will be shown along with the syntax which will be mentioned next to it in ` Code block `
+
 ***
 > HEADING:
 
