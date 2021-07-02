@@ -101,4 +101,4 @@
 [![Image Name](https://cutt.ly/pnDCkDG)](https://www.youtube.com/) 
 
 ***
-<a href="#top">  <img src="https://cutt.ly/yn4LGhR" width="65px" height="65px"> </a>        
+<a href="#top">  Click here to go to the top of the page </a>        
