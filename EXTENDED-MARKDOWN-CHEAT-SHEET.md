@@ -8,7 +8,7 @@ For each command, I have given an example of how the command will be shown along
 
 > ESCAPE FORMATTING CHARACTERS: 
 
-Put backslash ` \ ` before the character you want to show. These characters may characters which will help formatting in markdown but you wish to display them. In such a case, you can display them mentioning the backslash ` \ ` before the character.
+If you wish to show a formatting character, put a backslash ` \ ` before the character you want to show. These characters may be characters that will help formatting in markdown but you wish to display them. In such a case, you can display them mentioning the backslash ` \ ` before the character.
 
 \* Hi ! \*    |   `  \* Hi ! \* ` 
 
